@@ -1,0 +1,19 @@
+{
+  "name": "gestor-tareas-funcional",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "vite build",
+    "start": "node --env-file=.env servidor.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5",
+    "pg": "^8",
+    "react": "^19",
+    "react-dom": "^19"
+  },
+  "devDependencies": {
+    "vite": "^7"
+  }
+}
